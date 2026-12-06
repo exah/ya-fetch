@@ -76,7 +76,7 @@
   "devDependencies": {
     "@size-limit/preset-small-lib": "^11.2.0",
     "auto-changelog": "^2.5.0",
-    "del-cli": "^5.1.0",
+    "del-cli": "^8.0.1",
     "jsdom": "^22.1.0",
     "msw": "^2.12.3",
     "np": "^10.2.0",
